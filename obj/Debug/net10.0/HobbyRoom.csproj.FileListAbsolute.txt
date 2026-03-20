@@ -1,0 +1,14 @@
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.AssemblyInfoInputs.cache
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.AssemblyInfo.cs
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.csproj.CoreCompileInputs.cache
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\bin\Debug\net10.0\HobbyRoom.exe
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\bin\Debug\net10.0\HobbyRoom.deps.json
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\bin\Debug\net10.0\HobbyRoom.runtimeconfig.json
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\bin\Debug\net10.0\HobbyRoom.dll
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\bin\Debug\net10.0\HobbyRoom.pdb
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.dll
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\refint\HobbyRoom.dll
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.pdb
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\HobbyRoom.genruntimeconfig.cache
+C:\Users\mario\source\repos\article\HobbyRoom\HobbyRoom\obj\Debug\net10.0\ref\HobbyRoom.dll
